@@ -15,15 +15,7 @@ Neural Storm 2026 · Track: Human Impact · Problem statement **HI-03** (Adaptiv
 
 This is a screening tool. It can't diagnose anything, and we haven't tested it with Indian children yet (more on that under Limitations).
 
-## Team
-
-| | |
-|---|---|
-| Team name | Terminal Breakers |
-| Members | Manaswi C, Reenu P, Harshita V K |
-| College | Nitte Meenakshi Institute of Technology |
-
-## Why we built this
+## Why I built this
 
 Somewhere around 5 to 15% of children have dyslexia. That's two to six children in a class of forty. In India it usually gets noticed late, after years of bad marks and being told to try harder. By then many children have decided they are "not good at studies", and that belief often lasts longer than the reading problem itself. Help works best when it starts early, around the first few years of school, which is exactly when most children here are still being missed. We looked at the screening tools that exist and kept running into the same few problems:
 
